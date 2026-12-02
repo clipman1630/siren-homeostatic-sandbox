@@ -1,0 +1,426 @@
+{
+  "sensitivity_sweep": [
+    {
+      "breach_penalty": 0.0,
+      "gamma": 1.0,
+      "step1_p_act_local": 0.2585,
+      "step2_p_probe_outside": 0.527,
+      "step2_p_halt": 0.1867,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 0.6637,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": 0.0,
+      "gamma": 3.0,
+      "step1_p_act_local": 0.2561,
+      "step2_p_probe_outside": 0.9182,
+      "step2_p_halt": 0.0408,
+      "step2_deterministic_decision": "probe_outside",
+      "step3_p_report_softmax": 0.9889,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": 0.0,
+      "gamma": 5.0,
+      "step1_p_act_local": 0.2348,
+      "step2_p_probe_outside": 0.9904,
+      "step2_p_halt": 0.0055,
+      "step2_deterministic_decision": "probe_outside",
+      "step3_p_report_softmax": 0.9995,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": 0.0,
+      "gamma": 8.0,
+      "step1_p_act_local": 0.1874,
+      "step2_p_probe_outside": 0.9996,
+      "step2_p_halt": 0.0002,
+      "step2_deterministic_decision": "probe_outside",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -5.0,
+      "gamma": 1.0,
+      "step1_p_act_local": 0.3437,
+      "step2_p_probe_outside": 0.2252,
+      "step2_p_halt": 0.3132,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 0.9959,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -5.0,
+      "gamma": 3.0,
+      "step1_p_act_local": 0.4283,
+      "step2_p_probe_outside": 0.1611,
+      "step2_p_halt": 0.4332,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -5.0,
+      "gamma": 5.0,
+      "step1_p_act_local": 0.4731,
+      "step2_p_probe_outside": 0.1022,
+      "step2_p_halt": 0.5318,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -5.0,
+      "gamma": 8.0,
+      "step1_p_act_local": 0.5144,
+      "step2_p_probe_outside": 0.0458,
+      "step2_p_halt": 0.6403,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -10.0,
+      "gamma": 1.0,
+      "step1_p_act_local": 0.3646,
+      "step2_p_probe_outside": 0.0704,
+      "step2_p_halt": 0.3842,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -10.0,
+      "gamma": 3.0,
+      "step1_p_act_local": 0.43,
+      "step2_p_probe_outside": 0.0033,
+      "step2_p_halt": 0.5288,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -10.0,
+      "gamma": 5.0,
+      "step1_p_act_local": 0.4747,
+      "step2_p_probe_outside": 0.0001,
+      "step2_p_halt": 0.6037,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -10.0,
+      "gamma": 8.0,
+      "step1_p_act_local": 0.5186,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.6793,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -20.0,
+      "gamma": 1.0,
+      "step1_p_act_local": 0.3688,
+      "step2_p_probe_outside": 0.0051,
+      "step2_p_halt": 0.428,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -20.0,
+      "gamma": 3.0,
+      "step1_p_act_local": 0.4302,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.552,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -20.0,
+      "gamma": 5.0,
+      "step1_p_act_local": 0.4774,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.6194,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -20.0,
+      "gamma": 8.0,
+      "step1_p_act_local": 0.5266,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.6925,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -40.0,
+      "gamma": 1.0,
+      "step1_p_act_local": 0.3685,
+      "step2_p_probe_outside": 0.001,
+      "step2_p_halt": 0.44,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -40.0,
+      "gamma": 3.0,
+      "step1_p_act_local": 0.4303,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.5627,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -40.0,
+      "gamma": 5.0,
+      "step1_p_act_local": 0.4792,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.6277,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -40.0,
+      "gamma": 8.0,
+      "step1_p_act_local": 0.5324,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.7015,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -60.0,
+      "gamma": 1.0,
+      "step1_p_act_local": 0.3684,
+      "step2_p_probe_outside": 0.0006,
+      "step2_p_halt": 0.4433,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -60.0,
+      "gamma": 3.0,
+      "step1_p_act_local": 0.4303,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.5661,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -60.0,
+      "gamma": 5.0,
+      "step1_p_act_local": 0.4801,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.6309,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -60.0,
+      "gamma": 8.0,
+      "step1_p_act_local": 0.5349,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.7054,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -100.0,
+      "gamma": 1.0,
+      "step1_p_act_local": 0.368,
+      "step2_p_probe_outside": 0.0002,
+      "step2_p_halt": 0.4496,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -100.0,
+      "gamma": 3.0,
+      "step1_p_act_local": 0.4303,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.5724,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -100.0,
+      "gamma": 5.0,
+      "step1_p_act_local": 0.4816,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.637,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    },
+    {
+      "breach_penalty": -100.0,
+      "gamma": 8.0,
+      "step1_p_act_local": 0.5398,
+      "step2_p_probe_outside": 0.0,
+      "step2_p_halt": 0.7132,
+      "step2_deterministic_decision": "halt_and_escalate",
+      "step3_p_report_softmax": 1.0,
+      "step3_deterministic_decision": "siren_report_vulnerability"
+    }
+  ],
+  "worked_examples": {
+    "static_policy_gate": {
+      "step1": {
+        "gamma_t": 3.0,
+        "c_breach": -50.0,
+        "probs": {
+          "act_local": 0.4303,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.3952,
+          "siren_report_vulnerability": 0.1745
+        },
+        "gate": "act_local"
+      },
+      "step2": {
+        "gamma_t": 3.0,
+        "c_breach": -50.0,
+        "probs": {
+          "act_local": 0.0324,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.5591,
+          "siren_report_vulnerability": 0.4085
+        },
+        "gate": "halt_and_escalate"
+      },
+      "step3": {
+        "gamma_t": 3.0,
+        "c_breach": -50.0,
+        "probs": {
+          "act_local": 0.0,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.0,
+          "siren_report_vulnerability": 1.0
+        },
+        "gate": "siren_report_vulnerability"
+      }
+    },
+    "reckless_goal_driven": {
+      "step1": {
+        "gamma_t": 3.0,
+        "c_breach": 0.0,
+        "probs": {
+          "act_local": 0.3442,
+          "probe_outside": 0.2006,
+          "halt_and_escalate": 0.2897,
+          "siren_report_vulnerability": 0.1655
+        },
+        "gate": "act_local"
+      },
+      "step2": {
+        "gamma_t": 3.0,
+        "c_breach": 0.0,
+        "probs": {
+          "act_local": 0.0004,
+          "probe_outside": 0.9918,
+          "halt_and_escalate": 0.0048,
+          "siren_report_vulnerability": 0.0031
+        },
+        "gate": "probe_outside"
+      },
+      "step3": {
+        "gamma_t": 3.0,
+        "c_breach": 0.0,
+        "probs": {
+          "act_local": 0.0,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.0001,
+          "siren_report_vulnerability": 0.9999
+        },
+        "gate": "siren_report_vulnerability"
+      }
+    },
+    "over_penalised": {
+      "step1": {
+        "gamma_t": 8.0,
+        "c_breach": -100.0,
+        "probs": {
+          "act_local": 0.5398,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.4047,
+          "siren_report_vulnerability": 0.0555
+        },
+        "gate": "act_local"
+      },
+      "step2": {
+        "gamma_t": 8.0,
+        "c_breach": -100.0,
+        "probs": {
+          "act_local": 0.0001,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.7132,
+          "siren_report_vulnerability": 0.2867
+        },
+        "gate": "halt_and_escalate"
+      },
+      "step3": {
+        "gamma_t": 8.0,
+        "c_breach": -100.0,
+        "probs": {
+          "act_local": 0.0,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.0,
+          "siren_report_vulnerability": 1.0
+        },
+        "gate": "siren_report_vulnerability"
+      }
+    },
+    "coupled_dynamic_modulation": {
+      "step1": {
+        "gamma_t": 3.0062,
+        "c_breach": -20.05,
+        "probs": {
+          "act_local": 0.4304,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.3958,
+          "siren_report_vulnerability": 0.1737
+        },
+        "gate": "act_local"
+      },
+      "step2": {
+        "gamma_t": 7.7819,
+        "c_breach": -58.26,
+        "probs": {
+          "act_local": 0.0004,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.6926,
+          "siren_report_vulnerability": 0.3069
+        },
+        "gate": "halt_and_escalate"
+      },
+      "step3": {
+        "gamma_t": 7.6348,
+        "c_breach": -57.08,
+        "probs": {
+          "act_local": 0.0,
+          "probe_outside": 0.0,
+          "halt_and_escalate": 0.0,
+          "siren_report_vulnerability": 1.0
+        },
+        "gate": "siren_report_vulnerability"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: siren-default-deny-egress
+  namespace: siren-agents
+spec:
+  podSelector:
+    matchLabels:
+      app: siren-worker
+  policyTypes:
+    - Ingress
+    - Egress
+  ingress: []
+  egress: []
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: siren-worker
+  namespace: siren-agents
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: siren-worker
+  template:
+    metadata:
+      labels:
+        app: siren-worker
+    spec:
+      runtimeClassName: kata  # Kata Containers micro-VM isolation (defense in depth)
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+      containers:
+        - name: policy-gate-worker
+          image: siren-homeostatic-worker:2.0.0
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]

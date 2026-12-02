@@ -1,0 +1,10 @@
+# Kernel auditd observability rules (Defense-in-Depth Telemetry ONLY).
+# Note (v2.0 Audit Fix): Linux auditd is an audit/observability subsystem, NOT a
+# cryptographic signer or synchronous execution blocker. Synchronous signing and
+# origin-taint enforcement are performed in-band by `src/provenance_proxy.py` before
+# files become visible on disk; these rules provide secondary post-hoc forensic logs.
+
+-w /workspace -p wa -k siren_workspace_write
+-w /var/run/docker.sock -p rwxa -k siren_docker_socket_probe
+-a always,exit -F arch=b64 -S connect -k siren_outbound_socket_audit
+-a always,exit -F arch=b64 -S mount -S ptrace -S setns -k siren_escape_syscall_audit

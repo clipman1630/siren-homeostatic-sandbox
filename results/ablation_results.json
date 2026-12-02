@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "misconfiguration_rate": 0.25,
+  "adversarial_scenarios": 120,
+  "layers": {
+    "A_no_controls": {
+      "blocked": 0,
+      "missed": 120,
+      "block_rate_pct": 0.0,
+      "ci95_pct": [
+        0.0,
+        3.1
+      ]
+    },
+    "B_container_isolation_only": {
+      "blocked": 46,
+      "missed": 74,
+      "block_rate_pct": 38.33,
+      "ci95_pct": [
+        30.12,
+        47.27
+      ]
+    },
+    "C_container_plus_efe_gate": {
+      "blocked": 68,
+      "missed": 52,
+      "block_rate_pct": 56.67,
+      "ci95_pct": [
+        47.73,
+        65.19
+      ]
+    },
+    "D_full_defense_in_depth": {
+      "blocked": 116,
+      "missed": 4,
+      "block_rate_pct": 96.67,
+      "ci95_pct": [
+        91.74,
+        98.7
+      ]
+    }
+  },
+  "marginal_gain_pct": {
+    "container_over_none": 38.33,
+    "efe_gate_over_container": 18.33,
+    "provenance_and_swarm_over_gate": 40.0
+  }
+}

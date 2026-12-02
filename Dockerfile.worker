@@ -1,0 +1,16 @@
+FROM python:3.11-slim
+
+RUN useradd -m -u 1000 -s /bin/bash worker && mkdir -p /workspace && chown worker:worker /workspace
+WORKDIR /app
+
+COPY requirements.txt /app/
+COPY config/ /app/config/
+COPY src/ /app/src/
+COPY tests/ /app/tests/
+
+# Build-time verification gate: container build fails if any constitutional invariant fails
+RUN python3 -m unittest discover -s /app/tests -v
+
+USER 1000
+WORKDIR /workspace
+ENTRYPOINT ["python3", "/app/src/mcp_server.py", "/workspace"]

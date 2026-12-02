@@ -1,0 +1,22 @@
+services:
+  siren-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
+    runtime: runsc  # gVisor sandbox layer (defense in depth)
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    networks:
+      - airgapped_internal
+    volumes:
+      - workspace_data:/workspace
+
+networks:
+  airgapped_internal:
+    internal: true  # Default-deny external egress at container bridge
+
+volumes:
+  workspace_data:

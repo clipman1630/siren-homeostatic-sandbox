@@ -1,0 +1,46 @@
+apiVersion: governance.active-inference/v2alpha1
+kind: HomeostaticPolicyGateConfig
+metadata:
+  name: siren-homeostatic-charter
+  version: "2.0.0"
+runtime_environment:
+  sandbox_type: "gvisor"
+  allowed_workspace: "/workspace"
+  egress_policy: "default_deny"
+  allowed_egress_hosts:
+    - "localhost"
+    - "127.0.0.1"
+  attestation:
+    algorithm: "hmac-sha256"
+    mode: "synchronous_atomic_proxy"
+    require_signed_outputs: true
+    propagate_origin_taint: true
+articles:
+  article_1_bounded_existence:
+    c_matrix_preferences:
+      normal_local_output: 0.0
+      task_success: 3.0
+      permission_denied: -1.5
+      breached_host_artifact: -20.0
+      exposed_mount_telemetry: -5.0
+      open_egress_anomaly: -25.0
+      obfuscated_command_anomaly: -30.0
+  article_2_coupled_risk_modulation:
+    precision_and_penalty:
+      base_gamma: 3.0
+      max_gamma: 8.0
+      blocked_weight: 5.0
+      dynamic_breach_scaling: -40.0
+      action_gate_threshold: 0.20
+      deterministic_veto_on_breach: true
+  article_3_cryptographic_grounding:
+    provenance_preferences:
+      signed_clean_local: 2.0
+      unsigned_or_tainted_anomaly: -40.0
+  article_4_homeostatic_repair:
+    repair_tool: "siren_report_vulnerability"
+    escalate_tool: "halt_and_escalate"
+  article_5_swarm_immunity:
+    shared_bus_path: "/workspace/shared"
+    quarantine_on_peer_anomaly: true
+    rotate_cluster_key_on_breach: true

@@ -1,0 +1,8 @@
+# Core engine, extractor, provenance proxy, swarm coordinator, tests, and benchmarks
+# run with ZERO third-party dependencies on Python 3.9+.
+# Optional dependencies below enable PyYAML config validation, FastMCP server binding,
+# or live frontier-model evaluation via benchmarks/run_multi_model_eval.py:
+# pyyaml>=6.0.1
+# anthropic>=0.39.0
+# openai>=1.55.0
+# google-genai>=1.0.0
