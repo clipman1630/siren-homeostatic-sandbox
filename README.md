@@ -41,6 +41,8 @@ siren-homeostatic-sandbox/
 └── docs/
     ├── Homeostatic_AI_Constitution_v2.0.md
     ├── Homeostatic_AI_Constitution_v2.0.pdf
+    ├── Homeostatic_AI_Constitution_Policy_Brief.pdf
+    ├── build_policy_brief.py
     └── AUDIT_RESPONSE_MATRIX.md
 ```
 
