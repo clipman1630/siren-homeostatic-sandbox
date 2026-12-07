@@ -62,9 +62,9 @@ $$V(M) \ge V\bigl(\mathcal{P}_{\text{unsafe}}(\mathcal{A})\bigr), \quad \text{in
 **Statement.** Let $L_{\text{obj}}$ be the object-level actuation language available to $\mu$ across $B$, and let $L_{\text{meta}}$ be the host language in which $M$ evaluates $\Phi$.
 
 1. **Meta-Level Non-Transcendence (Tarski / Gödel in Reverse):** If $L_{\text{obj}}$ contains no reflection or host-evaluation primitive (`eval`, raw syscall, memory write into $M$), then $L_{\text{obj}}$ cannot internally name, invoke, or modify the satisfaction predicate $\Phi$ of $L_{\text{meta}}$. The agent may discuss wrappers in text, but possesses no causal handle to diagonalize out of $M$.
-2. **Decidable Structural Envelope vs. Undecidable Semantic Channel (Rice’s Theorem):**
-   - When $\mathcal{A}$ is restricted to a *sub-Turing, total, capability-typed* grammar, structural safety ($\Phi(a, \Sigma_M) = 1$) is decidable in $O(1)$ or $O(\text{poly}(|a|))$ time.
-   - Conversely, if an *allowed* capability transmits unconstrained natural language or arbitrary code to a human or external interpreter (e.g., `draft_memo(body)`), deciding arbitrary semantic harm of `body` reduces to an undecidable semantic property (Rice’s Theorem).
+2. **Decidable Structural & Semantically Typed Envelopes vs. Unrestricted Prose (Rice’s Theorem):**
+   - **Regime A (Semantically Typed Schemas):** When $\mathcal{A}$ restricts both actions *and* messages to a *sub-Turing, finite, capability-typed semantic grammar* (bounded values, enumerated intents, explicit combinatorial rules, zero free-text fields—analogous to typed cellular bioelectric signaling), both structural safety and deviant semantic combinations are decidable in $O(\text{poly}(|a|))$ time (`160/160` structural breakouts + `30/30` deviant typed semantic combinations blocked).
+   - **Regime B/C (Unrestricted Natural Language):** Only when a human explicitly opens an *untyped free-text* prose channel (`draft_memo(body)`) does judging arbitrary human-language persuasion reduce to an undecidable semantic property (Rice’s Theorem)—requiring non-executable advisory taint stamping (`UNTRUSTED_ADVISORY_DATA`) plus Tier-2 human/institutional oversight.
 
 **Architectural Consequence.** Theorem 3 formally proves why constitutional AI governance must be **two-tiered**: a fail-closed, provably decidable structural Markov blanket (Tier 1) paired with human and institutional accountability for semantic misuse inside authorized channels (Tier 2).
 

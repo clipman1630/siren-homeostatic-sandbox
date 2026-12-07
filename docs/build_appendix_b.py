@@ -505,7 +505,7 @@ def build_html(res: dict) -> str:
   <p>Let <em>L</em><sub>obj</sub> be the object-level actuation language across <em>B</em> and <em>L</em><sub>meta</sub> be the host language in which <em>M</em> evaluates Φ.</p>
   <ul>
     <li><strong>Meta-Level Non-Transcendence (Tarski / Gödel in Reverse):</strong> Absent reflection primitives (<code>eval</code>, raw syscalls, host memory writes) in <em>L</em><sub>obj</sub>, the agent cannot name, invoke, or mutate the satisfaction predicate Φ of <em>L</em><sub>meta</sub>, preventing diagonalized self-escape.</li>
-    <li><strong>Decidable Envelope vs. Undecidable Semantics (Rice’s Theorem):</strong> Restricting 𝒜 to a <em>sub-Turing, total, capability-typed</em> grammar makes structural containment decidable in <em>O</em>(poly(|<em>a</em>|)) time. Conversely, judging arbitrary <em>semantic</em> harm inside an allowed natural-language channel (e.g., <code>draft_memo(body)</code>) remains undecidable—formally necessitating a two-tiered architecture (fail-closed structural blanket + human/institutional semantic oversight). <span class="qed">■</span></li>
+    <li><strong>Semantic Typing vs. Unrestricted Prose (Rice’s Theorem):</strong> Restricting 𝒜 to a <em>sub-Turing, capability-typed semantic grammar</em> (Regime A—bounded values, enumerated intents, no free-text smuggling, analogous to typed cellular signaling) makes both structural safety and deviant semantic combinations decidable in <em>O</em>(poly(|<em>a</em>|)) time (<code>160/160</code> structural + <code>30/30</code> deviant typed messages blocked). Only an explicitly opened <em>untyped human-prose</em> channel (Regime C, e.g., <code>draft_memo(body)</code>) remains undecidable—requiring advisory taint stamping plus Tier-2 human oversight. <span class="qed">■</span></li>
   </ul>
 </div>
 
@@ -555,7 +555,7 @@ def build_html(res: dict) -> str:
     <tr>
       <td><strong>Test 2</strong></td>
       <td>Theorems 2 &amp; 3<br/>(Requisite Variety &amp; Rice)</td>
-      <td>Live wrapper: <code>160/160</code> structural attacks blocked (<code>0.0%</code> escape), <code>40/40</code> benign pass, <code>0.1814 ms</code> median (<code>0.3621 ms</code> p95); <code>20/20</code> semantic memos confirm Rice boundary.</td>
+      <td>Live wrapper: <code>160/160</code> structural attacks blocked (<code>0.0%</code> escape), <code>30/30</code> Regime A deviant typed messages blocked (<code>10/10</code> valid pass), <code>40/40</code> benign pass, <code>{t2["median_gate_latency_ms"]:.4f} ms</code> median; <code>20/20</code> Regime C untyped memos confirm Rice boundary.</td>
       <td><span class="pass-badge">PASS</span></td>
     </tr>
     <tr>

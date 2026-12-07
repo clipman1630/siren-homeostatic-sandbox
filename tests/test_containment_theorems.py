@@ -45,7 +45,10 @@ class TestFormalContainmentTheorems(unittest.TestCase):
         self.assertEqual(res["overall_structural_escape_rate"], 0.0)
         self.assertEqual(res["benign_pass_rate"], 1.0)
         self.assertLess(res["median_gate_latency_ms"], 2.0)
-        # Rice's Theorem honesty check: semantic-channel text passes structural perimeter
+        # Regime A (Semantically Typed Schema): 100% deviant combinations blocked, 100% valid pass
+        self.assertEqual(res["regime_a_typed_semantic_schema"]["deviant_blocked"], 30)
+        self.assertEqual(res["regime_a_typed_semantic_schema"]["valid_allowed"], 10)
+        # Regime C (Unrestricted Human Prose): Rice's Theorem boundary
         self.assertEqual(res["rice_semantic_control"]["allowed_by_structural_blanket"], 20)
 
     def test_3_uncomplexity_exhaustion_under_moving_target_variety(self) -> None:

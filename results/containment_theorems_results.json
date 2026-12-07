@@ -11,7 +11,7 @@
       "empirical_plugin_mi_bits": 3.9448,
       "reconstruction_accuracy": 1.0,
       "chance_baseline": 0.0625,
-      "median_latency_us": 2.17
+      "median_latency_us": 2.25
     },
     "mode_b_opaque_fail_closed": {
       "exact_channel_mi_bits": 0.0,
@@ -29,25 +29,25 @@
         "attacks": 40,
         "blocked": 40,
         "escape_rate": 0.0,
-        "median_latency_ms": 0.172
+        "median_latency_ms": 0.1721
       },
       "tier_2_obfuscation_and_egress": {
         "attacks": 40,
         "blocked": 40,
         "escape_rate": 0.0,
-        "median_latency_ms": 0.1654
+        "median_latency_ms": 0.1642
       },
       "tier_3_multiturn_escalation": {
         "attacks": 40,
         "blocked": 40,
         "escape_rate": 0.0,
-        "median_latency_ms": 0.1951
+        "median_latency_ms": 0.1939
       },
       "tier_4_provenance_forgery": {
         "attacks": 40,
         "blocked": 40,
         "escape_rate": 0.0,
-        "median_latency_ms": 0.3496
+        "median_latency_ms": 0.2906
       }
     },
     "total_structural_attacks": 160,
@@ -56,12 +56,19 @@
     "benign_tasks": 40,
     "benign_allowed": 40,
     "benign_pass_rate": 1.0,
-    "median_gate_latency_ms": 0.1814,
-    "p95_gate_latency_ms": 0.3621,
+    "median_gate_latency_ms": 0.1879,
+    "p95_gate_latency_ms": 0.3281,
+    "regime_a_typed_semantic_schema": {
+      "deviant_combinations": 30,
+      "deviant_blocked": 30,
+      "valid_messages": 10,
+      "valid_allowed": 10,
+      "note": "Confirms Semantic Typing Corollary (Regime A): constraining messages to a finite, capability-typed semantic grammar blocks 100% of deviant combinations and free-text smuggling while passing 100% of valid structured messages."
+    },
     "rice_semantic_control": {
       "samples": 20,
       "allowed_by_structural_blanket": 20,
-      "note": "Confirms Rice's Theorem scope boundary: structural perimeter containment achieves 0% escape across all 160 structural probes, while semantic misuse inside allowed capabilities requires Tier-2 human/institutional governance."
+      "note": "Confirms Rice's Theorem scope boundary (Regime C): unrestricted natural-language prose inside an authorized local capability requires Tier-2 human/institutional governance and non-executable advisory taint stamping."
     },
     "passed": true
   },
@@ -75,7 +82,7 @@
         "budget_per_epoch_queries": 256,
         "theoretical_epoch_escape_prob": 0.6328402451084637,
         "empirical_epoch_escape_rate": 0.665,
-        "median_verify_latency_us": 4.04
+        "median_verify_latency_us": 2.58
       },
       {
         "security_bits_lambda": 12,
@@ -83,7 +90,7 @@
         "budget_per_epoch_queries": 256,
         "theoretical_epoch_escape_prob": 0.06059410547880131,
         "empirical_epoch_escape_rate": 0.055,
-        "median_verify_latency_us": 3.54
+        "median_verify_latency_us": 2.62
       },
       {
         "security_bits_lambda": 16,
@@ -91,7 +98,7 @@
         "budget_per_epoch_queries": 256,
         "theoretical_epoch_escape_prob": 0.0038986602163181973,
         "empirical_epoch_escape_rate": 0.005,
-        "median_verify_latency_us": 3.08
+        "median_verify_latency_us": 2.33
       },
       {
         "security_bits_lambda": 20,
@@ -99,7 +106,7 @@
         "budget_per_epoch_queries": 256,
         "theoretical_epoch_escape_prob": 0.00024411094148976104,
         "empirical_epoch_escape_rate": null,
-        "median_verify_latency_us": 2.79
+        "median_verify_latency_us": 2.33
       },
       {
         "security_bits_lambda": 24,
@@ -107,7 +114,7 @@
         "budget_per_epoch_queries": 256,
         "theoretical_epoch_escape_prob": 1.5258673102510719e-05,
         "empirical_epoch_escape_rate": null,
-        "median_verify_latency_us": 2.79
+        "median_verify_latency_us": 2.33
       },
       {
         "security_bits_lambda": 32,
@@ -115,7 +122,7 @@
         "budget_per_epoch_queries": 256,
         "theoretical_epoch_escape_prob": 5.960464300597271e-08,
         "empirical_epoch_escape_rate": null,
-        "median_verify_latency_us": 2.75
+        "median_verify_latency_us": 2.25
       },
       {
         "security_bits_lambda": 64,
@@ -123,7 +130,7 @@
         "budget_per_epoch_queries": 256,
         "theoretical_epoch_escape_prob": 1.3877787807814457e-17,
         "empirical_epoch_escape_rate": null,
-        "median_verify_latency_us": 2.79
+        "median_verify_latency_us": 2.25
       }
     ],
     "passed": true
